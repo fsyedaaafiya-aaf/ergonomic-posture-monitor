@@ -1,0 +1,2 @@
+model,accuracy_percent,precision_percent,recall_percent,roc_auc_percent,test_frames,true_negative,false_positive,false_negative,true_positive
+EfficientNetB0,99.68,100,99.58,99.92,1236,282,0,4,950
